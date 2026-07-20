@@ -1,0 +1,17 @@
+Ananya Sharma
+ananya.sharma@email.com | +91 98765 43210
+
+Summary
+Frontend developer with 2 years of experience building React applications.
+
+Skills
+React, JavaScript, TypeScript, Tailwind CSS, HTML, CSS, Git, REST API, Redux, Figma
+
+Experience
+Frontend Developer Intern, PixelWorks (2024-2025)
+- Built responsive UI components using React and Tailwind CSS
+- Integrated REST APIs for product listing and cart features
+- Collaborated with designers using Figma to implement pixel-perfect UI
+
+Education
+B.Tech Computer Science, 2025

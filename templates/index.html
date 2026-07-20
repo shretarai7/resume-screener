@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Resume Screener</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/2.44.0/iconfont/tabler-icons.min.css">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div>
+      <h1>Smart Resume Screener</h1>
+      <div class="tagline">candidate ranking, sorted by fit</div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <div class="panel">
+      <h2>Set the role</h2>
+      <p class="hint">Paste the job description, then drop in resumes to rank.</p>
+
+      <label class="field-label" for="jobDescription">Job description</label>
+      <textarea id="jobDescription" placeholder="e.g. Looking for a Frontend Developer with React, TypeScript, Tailwind CSS, REST API integration, and Git experience..."></textarea>
+
+      <label class="field-label" style="margin-top:18px;">Resumes</label>
+      <div class="dropzone" id="dropzone">
+        <i class="ti ti-file-upload"></i>
+        <p><strong>Drop resumes here</strong> or click to browse</p>
+        <p class="filenote">PDF, DOCX, or TXT — multiple files allowed</p>
+      </div>
+      <input type="file" id="fileInput" multiple accept=".pdf,.docx,.txt" style="display:none;">
+      <div id="fileList"></div>
+
+      <button id="rankBtn"><i class="ti ti-sort-descending-2" style="margin-right:6px;"></i>Rank candidates</button>
+      <div id="errorBox" class="error-box" style="display:none;"></div>
+    </div>
+
+    <div class="results">
+      <div class="results-head">
+        <h2>Ranked candidates</h2>
+        <span class="count" id="resultCount"></span>
+      </div>
+      <div id="resultsContainer">
+        <div class="empty-state">
+          <i class="ti ti-clipboard-list"></i>
+          <p>Add a job description and resumes, then rank candidates to see results here.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

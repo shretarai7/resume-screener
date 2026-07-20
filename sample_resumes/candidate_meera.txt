@@ -1,0 +1,21 @@
+Meera Iyer
+meera.iyer@email.com | +91 90000 11223
+
+Summary
+Full-stack developer skilled in React, Next.js, Node.js and TypeScript with strong UI/UX sense.
+
+Skills
+React, Next.js, Node.js, TypeScript, Tailwind CSS, MongoDB, REST API, Git, GitHub, Figma, Jest
+
+Experience
+Full Stack Developer Intern, Codeflare (2024-2025)
+- Built a Next.js e-commerce storefront with TypeScript and Tailwind CSS
+- Wrote unit tests using Jest to maintain code quality
+- Used Git and GitHub for version control and collaborative development
+
+Projects
+- AI Chatbot using Next.js and OpenAI API
+- Portfolio site deployed on Vercel
+
+Education
+B.Tech Computer Science, 2025, CGPA 8.6

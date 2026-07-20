@@ -1,0 +1,17 @@
+Rahul Verma
+rahul.verma99@email.com | 9123456780
+
+Summary
+Backend engineer focused on Node.js and databases, some exposure to frontend.
+
+Skills
+Node.js, Express, MongoDB, SQL, Python, Docker, Git, AWS
+
+Experience
+Backend Developer, DataCore Systems (2023-2025)
+- Designed REST APIs using Node.js and Express
+- Managed MongoDB and PostgreSQL databases
+- Deployed services using Docker and AWS
+
+Education
+B.Tech Information Technology, 2023
