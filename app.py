@@ -7,7 +7,7 @@ from resume_parser import extract_text, extract_contact_info
 from ranker import rank_candidates
 
 app = Flask(__name__)
-UPLOAD_DIR = os.path.join(os.path.dirname(__file__), "uploads")
+UPLOAD_DIR = "/tmp/uploads"
 os.makedirs(UPLOAD_DIR, exist_ok=True)
 ALLOWED_EXT = {".pdf", ".docx", ".txt"}
 
